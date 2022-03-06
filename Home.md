@@ -143,8 +143,7 @@
 
 
 #### Prototipos de interfaces de usuario
-![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Prototipos%20de%20interfaces%20de%20usuario%20-%20JEVG.png)
-
+![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Prototipo%20de%20interfaces%20de%20usuario%20-%20JEVG.png)
 #### FIRMAS DE ACEPTACIÓN:
 | Nombre  | Dependencia  |  Teléfono |  Firma |
 | ------------ | ------------ | ------------ | ------------ |
