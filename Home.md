@@ -131,7 +131,7 @@
 ### 6.	DISEÑO DE LA ARQUITECTURA DE SOLUCION 
 
 #### Vista Lógica
-
+![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Vista%20L%C3%B3gica%20-%20JEVG.png)
 
 #### Vista de Implementación
 
