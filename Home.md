@@ -116,7 +116,7 @@
 
 #### Criterios de Aceptación
 |  N° | Titulo  | Contexto | Evento | 
-| ------------ | ------------ |
+| ------------ | ------------ | ------------ | ------------ |
 | 1   | El cliente llena el formulario | Si la solicitud es incorrecta se muestra un mensaje de error  |  Se manda al proceso de pago para finalizar la transaccion  |
 | 2 | El cliente crea una cuenta | Registra los datos, si no coinciden con el fromulario, se muestra un mensaje de error y debe de verficar lo que proporcionó  | Verá el seguimiento de cada una de las actualizaciones del proceso legal.  |
 | 3 | ...  | ...  |  ... |
