@@ -58,11 +58,10 @@
 
 #### Términos de Referencia
 
-| Alcance de la solución | Automatizar las demandas de los clientes, a traves de una página web llenando un formulario. |
-| ------------ |
+| Alcance de la solución | Automatizar las demandas de los clientes, a traves de una página web llenando un formulario.|
+| ------------ | ------------ |
 | Requerimientos Funcionales y criterios de aceptación | Para dar seguimiento a su demanda, el cliente crea una cuenta en la plataforma y verá el seguimiento de cada una de las actualizaciones del proceso legal.  Al usuario le llegan correos de notificación para saber el avance de su proceso.|
-| Requerimientos no Funcionales y de calidad |** SSL: Secure Sockets Layer**
-   |
+| Requerimientos no Funcionales y de calidad |** SSL: Secure Sockets Layer**|
 | Interesados en la solución | ** e y **: Eficientar y automatizar el proceso de demandas de sus clientes |
 | Precondiciones  |La página debe de ser responsive para poderla ver desde el celular. La preferncia de colores del cliente es azul marino y blanco, pero acepta propuestas.|
 | Requisitos Técnicos  | **Desarrollo**: Responsive     ;     **Base de datos**: MySQL     ;     **Lenguaje**: C#, Java, JavaScript, PHP.    |
@@ -80,11 +79,11 @@
 
 #### Plan estratégico de fases del proyecto
 | Responsable| launchx03224 |Fecha| 17/02/22|
-| :------------: | :------------: |
+| ------------ | ------------ | ------------ | ------------ |
 
 
 | N°  | Nombre etapa  |  Actividad |  Rol Responsable | Fecha I/F| Comentarios|
-| ------------ | ------------ | ------------ | ------------ |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
 | 1  | Planeación  | Diseño básico | Administrativo | 17/02/22 - S/F  | S/C  |
 |  2 |  Backend  | lógica de la página  | Programador | 17/02/22 - S/F   |  S/C |
 |  3 |  Frontend | Implementación de la página  | Creativo  |  17/02/22 - S/F |  S/C |
