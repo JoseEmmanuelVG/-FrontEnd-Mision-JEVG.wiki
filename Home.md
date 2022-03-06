@@ -95,3 +95,35 @@
 | ------------ | ------------ | ------------ | ------------ |
 | Interesado  | Abogabot  | 55....  | Abo |
 | Responsable  | launchx03224 | 555...   | JEVG  |
+
+### 5.	LEVANTAMIENTO DEL REQUERIMIENTO DETALLADO
+
+#### HISTORIAS DE USUARIO
+|  N° | Aboga123Bot |
+| ------------ | ------------ |
+| Titulo  |  Demanda |
+| Fecha  | 17/02/22 |
+|  Estimación  | fn=fn-1+fn-2     ...  |
+
+#### Característica/Funcionalidad
+1. El administrador del sitio recbe la notificación de una nueva demanda y con los datos llenados del formulario se crea automaticamente el documento legal en formato word para empezar el proceso.
+2. El administrador recibe el pago y debe de ser capaz de verlo en un dashboard para ver la cantidad de ingresos recibidos.
+3. El administrador actualiza el proceso de la demanda y agrega comentarios en cada paso del proceso.
+
+#### Razón/Resultado
+- El cliente crea una cuenta en la plataforma y verá el seguimiento de cada una de las actualizaciones del proceso legal.
+- Al usuario le llegan correos de notificación para saber el avance de su proceso.
+
+#### Criterios de Aceptación
+|  N° | Titulo  | Contexto | Evento | 
+| ------------ | ------------ |
+| 1   | El cliente llena el formulario | Si la solicitud es incorrecta se muestra un mensaje de error  |  Se manda al proceso de pago para finalizar la transaccion  |
+| 2 | El cliente crea una cuenta | Registra los datos, si no coinciden con el fromulario, se muestra un mensaje de error y debe de verficar lo que proporcionó  | Verá el seguimiento de cada una de las actualizaciones del proceso legal.  |
+| 3 | ...  | ...  |  ... |
+
+#### FIRMAS DE ACEPTACIÓN:
+| Nombre  | Dependencia  |  Teléfono |  Firma |
+| ------------ | ------------ | ------------ | ------------ |
+| Interesado  | Abogabot  | 55....  | Abo |
+| Responsable  | launchx03224 | 555...   | JEVG  |
+
