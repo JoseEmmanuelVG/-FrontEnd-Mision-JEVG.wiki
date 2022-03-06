@@ -90,8 +90,7 @@
 |  3 |  Frontend | Implementación de la página  | Creativo  |  17/02/22 - S/F |  S/C |
 ...
 #### Diagrama de Planeación
-https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Diagrama%20de%20planeaci%C3%B3n%20-%20JEVG.png
-
+![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Diagrama%20de%20planeaci%C3%B3n%20-%20JEVG.png)
 #### FIRMAS DE ACEPTACIÓN:
 | Nombre  | Dependencia  |  Teléfono |  Firma |
 | ------------ | ------------ | ------------ | ------------ |
