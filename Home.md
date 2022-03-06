@@ -56,3 +56,44 @@
 
 ![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Modelamiento%20de%20Negocio%20-%20JEVG.png)
 
+#### Términos de Referencia
+
+| Alcance de la solución | Automatizar las demandas de los clientes, a traves de una página web llenando un formulario. |
+| ------------ |
+| Requerimientos Funcionales y criterios de aceptación | Para dar seguimiento a su demanda, el cliente crea una cuenta en la plataforma y verá el seguimiento de cada una de las actualizaciones del proceso legal.  Al usuario le llegan correos de notificación para saber el avance de su proceso.|
+| Requerimientos no Funcionales y de calidad |** SSL: Secure Sockets Layer**
+   |
+| Interesados en la solución | ** e y **: Eficientar y automatizar el proceso de demandas de sus clientes |
+| Precondiciones  |La página debe de ser responsive para poderla ver desde el celular. La preferncia de colores del cliente es azul marino y blanco, pero acepta propuestas.|
+| Requisitos Técnicos  | **Desarrollo**: Responsive     ;     **Base de datos**: MySQL     ;     **Lenguaje**: C#, Java, JavaScript, PHP.    |
+| Viabilidad Técnica  | **Es viable la automatización** |
+
+#### FIRMAS DE ACEPTACIÓN:
+| Nombre  | Dependencia  |  Teléfono |  Firma |
+| ------------ | ------------ | ------------ | ------------ |
+| Interesado  | Abogabot  | 55....  | Abo |
+| Responsable  | launchx03224 | 555...   | JEVG  |
+
+
+
+### 4.	FASE DE PLANEACIÓN Y GERENCIA DEL PROYECTO
+
+#### Plan estratégico de fases del proyecto
+| Responsable| launchx03224 |Fecha| 17/02/22|
+| :------------: | :------------: |
+
+
+| N°  | Nombre etapa  |  Actividad |  Rol Responsable | Fecha I/F| Comentarios|
+| ------------ | ------------ | ------------ | ------------ |
+| 1  | Planeación  | Diseño básico | Administrativo | 17/02/22 - S/F  | S/C  |
+|  2 |  Backend  | lógica de la página  | Programador | 17/02/22 - S/F   |  S/C |
+|  3 |  Frontend | Implementación de la página  | Creativo  |  17/02/22 - S/F |  S/C |
+...
+#### Diagrama de Planeación
+https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Diagrama%20de%20planeaci%C3%B3n%20-%20JEVG.png
+
+#### FIRMAS DE ACEPTACIÓN:
+| Nombre  | Dependencia  |  Teléfono |  Firma |
+| ------------ | ------------ | ------------ | ------------ |
+| Interesado  | Abogabot  | 55....  | Abo |
+| Responsable  | launchx03224 | 555...   | JEVG  |
