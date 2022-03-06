@@ -127,3 +127,34 @@
 | Interesado  | Abogabot  | 55....  | Abo |
 | Responsable  | launchx03224 | 555...   | JEVG  |
 
+
+### 6.	DISEÑO DE LA ARQUITECTURA DE SOLUCION 
+
+#### Vista Lógica
+
+
+#### Vista de Implementación
+
+
+#### Vista de Proceso
+
+
+#### Vista de Física
+
+
+#### Prototipos de interfaces de usuario
+
+
+#### FIRMAS DE ACEPTACIÓN:
+| Nombre  | Dependencia  |  Teléfono |  Firma |
+| ------------ | ------------ | ------------ | ------------ |
+| Interesado  | Abogabot  | 55....  | Abo |
+| Responsable  | launchx03224 | 555...   | JEVG  |
+
+
+
+
+
+
+
+
