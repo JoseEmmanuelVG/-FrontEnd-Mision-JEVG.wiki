@@ -1,0 +1,1 @@
+![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/Buyer%20persona%20-%20JEVG.png)
