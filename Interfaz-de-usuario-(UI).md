@@ -1,6 +1,9 @@
 # Interfaz de usuario (UI) - AbogaBot by JEVG
 
 ## Se realizo la interfaz utilizando Figma y juntando cada una de las ventanas en Canva para hacer un Collage 
+
+![](https://github.com/JoseEmmanuelVG/-FrontEnd-Mision-JEVG/blob/main/IMAGENES/GUI%20-%20JEVG.png)
+
 ### Primera Ventana
 Se uso el Template de: One Credit Card App UI (Community)
 Imagen de Logo jurídico recopilada de : https://pixabay.com/es/illustrations/abogado-escalas-de-justicia-juez-450205/
